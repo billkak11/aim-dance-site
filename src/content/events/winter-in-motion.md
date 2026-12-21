@@ -1,5 +1,5 @@
 ---
-title: Winter in Motion
+title: Winter in Motion- Drop in Intensive
 date: 2026-12-27
 time: 9:00-12:30 PM
 location: Melville
