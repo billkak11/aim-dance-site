@@ -150,26 +150,26 @@
   },
   "story_images": [
     {
+      "image": "/uploads/img-1036.jpg",
+      "alt": "AIM dancers performing on stage"
+    },
+    {
       "image": "/uploads/drive/home/train-1.jpg",
       "alt": "AIM dancers performing together"
     },
     {
       "image": "/uploads/drive/home/train-2.jpg",
       "alt": "AIM dancer performing on stage"
-    },
-    {
-      "image": "/uploads/img-1036.jpg",
-      "alt": "AIM dancers performing on stage"
     }
   ],
   "experience_photos": [
     {
-      "image": "/uploads/drive/home/connection-1.jpg",
-      "alt": "AIM dancer performing with confidence"
-    },
-    {
       "image": "/uploads/drive/home/connection-2.jpg",
       "alt": "AIM dancer on stage"
+    },
+    {
+      "image": "/uploads/drive/home/connection-1.jpg",
+      "alt": "AIM dancer performing with confidence"
     },
     {
       "image": "/uploads/drive/home/connection-3.jpg",
