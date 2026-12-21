@@ -22,9 +22,7 @@ content:
     path: src/content/events
     format: yaml-frontmatter
 
-    filename:
-      template: "{title}.md"
-      field: create
+    filename: "{title}.md"
 
     view:
       primary: title
@@ -113,9 +111,7 @@ content:
     path: src/content/staff
     format: yaml-frontmatter
 
-    filename:
-      template: "{name}.md"
-      field: create
+    filename: "{name}.md"
 
     view:
       primary: name
