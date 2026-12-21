@@ -1,5 +1,5 @@
 ---
-title: Winter in Motion
+title: Commack Winter in Motion- Drop in Intensive
 date: 2026-12-28
 time: 12:30-3:00 PM
 location: Commack
