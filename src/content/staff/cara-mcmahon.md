@@ -1,4 +1,3 @@
-
 ---
 name: Cara McMahon
 role: Dance Teacher

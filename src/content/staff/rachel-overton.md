@@ -1,4 +1,3 @@
-
 ---
 name: Rachel Overton
 role: Dance Teacher
