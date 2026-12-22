@@ -6,6 +6,7 @@ photos:
   - /uploads/client/recreational/rec-1.jpg
   - /uploads/client/recreational/rec-7.jpg
   - /uploads/copy-of-aim-may-907461.jpg
+  - /uploads/img-1058.png
 section: programs
 order: 1
 ---
