@@ -150,12 +150,12 @@
   },
   "story_images": [
     {
-      "image": "/uploads/drive/home/train-1.jpg",
-      "alt": "AIM dancers performing together"
-    },
-    {
       "image": "/uploads/img-1042.jpg",
       "alt": "AIM dancers performing on stage"
+    },
+    {
+      "image": "/uploads/drive/home/train-1.jpg",
+      "alt": "AIM dancers performing together"
     },
     {
       "image": "/uploads/drive/home/train-2.jpg",
@@ -181,8 +181,8 @@
     "alt": "AIM dancers performing"
   },
   "studio_photos": {
-    "melville": "/uploads/home/studio-1.jpg",
-    "commack": "/uploads/home/studio-2.jpg"
+    "melville": "/uploads/img-1038.jpg",
+    "commack": "/uploads/img-1039.jpg"
   },
   "recaps": [
     {
