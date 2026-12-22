@@ -345,10 +345,16 @@ content:
         type: text
         description: "One or two sentences shown under the title and in search results."
 
-      - name: image
-        label: Main Image
+      - name: card_image
+        label: Photo on the Programs Page
         type: image
-        description: "Optional picture for this page. Max file size: 5 MB."
+        description: "The photo shown on this program's card on the Programs page (program pages only). Max file size: 5 MB."
+
+      - name: photos
+        label: Page Photos
+        type: image
+        list: true
+        description: "The first photo is the large picture at the top of the page. The rest fill the photo section further down. Drag to reorder. Max file size: 5 MB each."
 
       - name: section
         label: Page Group
@@ -373,6 +379,81 @@ content:
         options:
           format: markdown
           media: false
+
+
+  # ==============================
+  # COMPETITION TEAMS & DANCER SPOTLIGHT
+  # ==============================
+  - name: competition_teams
+    label: Competition Teams & Dancer Spotlight
+    type: file
+    path: src/data/competition-teams.json
+    format: json
+
+    operations:
+      delete: false
+      rename: false
+
+    fields:
+      - name: melville
+        label: Melville Competition Teams
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Team Name
+            type: string
+            required: true
+          - name: ages
+            label: Ages
+            type: string
+            description: "Example: Ages 8-10"
+          - name: image
+            label: Team Photo
+            type: image
+            description: "Max file size: 5 MB."
+
+      - name: commack
+        label: Commack Competition Teams
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Team Name
+            type: string
+            required: true
+          - name: ages
+            label: Ages
+            type: string
+            description: "Example: Ages 8-10"
+          - name: image
+            label: Team Photo
+            type: image
+            description: "Max file size: 5 MB."
+
+      - name: spotlight
+        label: Dancer Spotlight
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Dancer & Title
+            type: string
+            required: true
+            description: "Example: Taylor M - ID Influencer"
+          - name: image
+            label: Photo
+            type: image
+            description: "Max file size: 5 MB."
 
 
   # ==============================

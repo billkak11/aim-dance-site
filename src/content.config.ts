@@ -99,6 +99,14 @@ const pages = defineCollection({
       .string()
       .optional(),
 
+    card_image: z
+      .string()
+      .optional(),
+
+    photos: z
+      .array(z.string())
+      .optional(),
+
 
     /* =====================================================
        SCHEDULE PAGE DATA

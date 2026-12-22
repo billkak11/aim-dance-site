@@ -4,6 +4,11 @@ description: Technique, creativity and confidence for dancers ages 2–18.
 image: /uploads/client/recreational/Copy of 114A8321.jpg
 section: programs
 order: 1
+card_image: '/uploads/drive/recreational/rec-main.jpg'
+photos:
+  - '/uploads/client/recreational/rec-1.jpg'
+  - '/uploads/client/recreational/rec-4.jpg'
+  - '/uploads/client/recreational/rec-7.jpg'
 ---
 Our recreational dance classes are designed for dancers ages **2–18** and include Ballet, Jazz, Lyrical, Tap, Acro and Hip Hop.
 
