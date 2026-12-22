@@ -81,6 +81,7 @@ const imageMap = {
 
               <img
                 src={
+                  p.data.card_image ||
                   imageMap[p.id] ||
                   '/uploads/client/general/general-2.jpg'
                 }

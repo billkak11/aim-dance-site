@@ -2,6 +2,10 @@
 title: About AIM
 description: Professional, technique-focused dance education in Melville and Commack, New York.
 image: /uploads/home/studio-1.jpg
+photos:
+  - '/uploads/client/general/general-4.jpg'
+  - '/uploads/client/general/general-8.jpg'
+  - '/uploads/client/general/general-11.jpg'
 ---
 ## Mission Statement
 

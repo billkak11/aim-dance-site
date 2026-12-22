@@ -3,6 +3,14 @@ title: Competition Team
 description: Advanced technique, performance opportunities and team training for dedicated dancers.
 section: programs
 order: 2
+card_image: '/uploads/drive/general/competition.jpg'
+photos:
+  - '/uploads/drive/general/competition.jpg'
+  - '/uploads/client/general/general-6.jpg'
+  - '/uploads/client/general/general-10.jpg'
+  - '/uploads/drive/general/to-use.jpg'
+  - '/uploads/drive/general/to-use-2.png'
+  - '/uploads/drive/summer/summer-2.png'
 ---
 The AIM Competition Team is designed for dancers who want to take their training and performance experience further.
 

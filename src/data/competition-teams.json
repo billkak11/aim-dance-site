@@ -1,0 +1,77 @@
+{
+  "melville": [
+    {
+      "name": "Minis",
+      "ages": "Ages 5–8",
+      "image": "/uploads/drive/competition-teams/mel-minis.png"
+    },
+    {
+      "name": "Petites",
+      "ages": "Ages 8–10",
+      "image": "/uploads/drive/competition-teams/mel-petites.jpg"
+    },
+    {
+      "name": "Juniors",
+      "ages": "Ages 9–11",
+      "image": "/uploads/drive/competition-teams/mel-juniors.jpg"
+    },
+    {
+      "name": "Teens",
+      "ages": "Ages 10–14",
+      "image": "/uploads/drive/competition-teams/mel-teens.jpg"
+    },
+    {
+      "name": "Seniors",
+      "ages": "Ages 13–18",
+      "image": "/uploads/drive/competition-teams/mel-seniors.jpg"
+    }
+  ],
+  "commack": [
+    {
+      "name": "Petites",
+      "ages": "Ages 5–8",
+      "image": "/uploads/drive/competition-teams/com-petites.png"
+    },
+    {
+      "name": "Juniors",
+      "ages": "Ages 8–11",
+      "image": "/uploads/drive/competition-teams/com-juniors.jpg"
+    },
+    {
+      "name": "Teens",
+      "ages": "Ages 11–13",
+      "image": "/uploads/drive/competition-teams/com-teens.png"
+    },
+    {
+      "name": "Seniors",
+      "ages": "Ages 13–18",
+      "image": "/uploads/drive/competition-teams/com-seniors.png"
+    }
+  ],
+  "spotlight": [
+    {
+      "title": "Taylor M- ID Influencer",
+      "image": "/uploads/drive/dancer-feature/taylor-m-id-influencer.jpg"
+    },
+    {
+      "title": "Tessa S- KAR Protege",
+      "image": "/uploads/drive/dancer-feature/tessa-s-kar-protege.jpg"
+    },
+    {
+      "title": "Spencer V- WILD Icon",
+      "image": "/uploads/drive/dancer-feature/spencer-v-wild-icon.jpg"
+    },
+    {
+      "title": "Kenley M-Essentials Designs Costume Model",
+      "image": "/uploads/drive/dancer-feature/kenley-m-essentials-designs-costume-model.jpg"
+    },
+    {
+      "title": "Reese W- Glamour Costumes Model",
+      "image": "/uploads/drive/dancer-feature/reese-w-glamour-costumes-model.jpg"
+    },
+    {
+      "title": "Lucia A- Purple Pixies Ambassador",
+      "image": "/uploads/drive/dancer-feature/lucia-a-purple-pixies-ambassador.jpg"
+    }
+  ]
+}
